@@ -1,28 +1,19 @@
-# Neighborhood Lab DSM
+# 515 Main Street
 
-Welcome to our collection of free, open-source tools built to help neighborhoods organize, track shared resources locally, and strengthen their blocks anywhere.
+Free tools to help independent makers, sidewalk vendors, and micro-ventures bypass regulatory hurdles and retain neighborhood wealth. Rooted in central Iowa, inspired by Judge Ruth Klotz.
 
-These tools make it simple to build local self-reliance, offered independent of money and politics. This project focuses on low-tech, transparent, and common-sense templates for everyday use wherever you live.
+## About This Project
+515 Main Street works as a practical translation layer for local commerce. We take complex city codes, sudden fee increases, and confusing licensing rules, then break them down into clear, open-source trackers and templates. Our goal is to help neighborhood entrepreneurs protect their businesses and keep wealth within the community.
 
-## Our North Star
-This project guides its work by following a custom blueprint. With this approach, democratic federalism serves as an anchor with a local focus as the common thread. **Neighborhood Lab DSM** sits under our main umbrella project, **Social Work Sandbox** - the home for our shared grassroots methods. This runs alongside two other sub-projects:
+This work is part of the Social Work Sandbox civic ecosystem, focusing on practical economic tools for everyday creators.
 
-*   **515 Main Street:** Resources focused on local economic well-being.
-*   **The Brickyard Framework:** Tools for addressing public policy and systemic roadblocks.
+## Repository Layout
+* **micro-venture-toolkit/**: Practical spreadsheets and playbooks for day-to-day business tracking.
+* **local-stock/**: An open database tracking neighborhood makers and commercial resources.
+* **sizing-up-the-system/**: Analytical breakdowns of local zoning shifts and commercial compliance friction.
 
+## Getting Started
+All tools in this repository are open source and designed to protect your privacy. You can download, copy, and modify any file here. The spreadsheets are built to run locally on your own computer or to be printed out on paper. No cloud tracking, no accounts required.
 
-Inspired by the historic example of Maria Pearson (Running Moccasins) from Iowa, we believe in taking direct action right where we live for cross-cultural community building.
-
-For true stories, local organizing tips, and deep dives into how these block grids operate on our streets, subscribe to our Substack newsletter.
-
----
-
-## Directory Overview
-
-* `front-porch-manual/`: Guides for setting up an independent block network. Contains our step-by-step organizing playbooks, simple task rotation, and formatting guidelines.
-  * `neighborhood-toolkit-template.csv`: Simple sheet for exchanging local resources.
-  * `exchange-log-template.csv`: Basic layout for logging mutual aid between neighbors.
-* `neighborhood-index/`: Processes for tracking open public community resources in the wider neighborhood area.
-  * `neighborhood-index-template.csv`: Template for sharing public resources such as neighborhood pantries, community gardens, or a tool lending library.
-* `tracking-the-blueprint/`: Templates built to help neighbors look at the big picture trends.
-  * `big-picture-framework.md`: A clear approach to sort through outside development, large-scale changes, and neighborhood transitions.
+## Disclaimer
+All tools are provided strictly on an as-is basis. We do not provide legal or financial warranties. Local operators are responsible for verifying their own legal and tax compliance before deploying these tools.

@@ -1,27 +1,23 @@
-# Contributing to Neighborhood Lab DSM
+# Contributing to 515 Main Street
 
-We appreciate anyone looking to help build our shared block strength. Following the direct and respectful approach of Maria Pearson, we believe real progress happens when we lower barriers to entry so that everyday people, not outside experts or corporations, can safely coordinate their own blocks.
+Thank you for helping us build and maintain free tools for independent creators and sidewalk vendors. By contributing to this project, you help safeguard neighborhood wealth from artificial regulatory barriers.
 
----
+## Our Ground Rules
+Before you start working on an issue or template update, please keep these core guidelines in mind:
+1. **Privacy First**: Never submit actual personal data, residential addresses, or phone numbers of local makers to this repository. All templates and spreadsheets must remain anonymized and clean for local deployment.
+2. **Main Street Clarity**: Keep your language direct, clear, and focused on practical common sense. Avoid dense academic theories and legal jargon.
+3. **Open Access**: All code, text templates, and spreadsheet structures are contributed under the CC0 1.0 Universal license, placing them fully in the public domain for anyone to use or fork without restrictions.
 
-## Ways to Pitch In
+## How to Contribute
 
-### 1. Improve the Local Templates
-If you have ideas for making our offline spreadsheets simpler or easier to read on digital devices, we welcome updates to:
-* `front-porch-manual/neighborhood-toolkit-template.csv`
-* `front-porch-manual/exchange-log-template.csv`
-* `neighborhood-index/neighborhood-index-template.csv`
+### Reporting Systemic Friction
+If you identify a new municipal fee increase, a predatory commercial zoning update, or an administrative barrier that paralyzes local vendors, open an issue in this repository. Clearly describe the rule change and how it impacts independent makers.
 
-### 2. Refine the Big Picture Framework
-Help us simplify how we look at outside pressures. If you notice new public messaging trends or want to add simple prompts to `tracking-the-blueprint/big-picture-framework.md`, your feedback helps neighbors protect their blocks proactively.
+### Updating Spreadsheet Templates
+If you notice an error in our CSV structures or want to suggest a clearer tracking column:
+1. Fork the repository and create a new branch for your edits.
+2. Keep the formatting lightweight so it runs on basic computer systems or text editors without paid software dependencies.
+3. Submit a pull request with a brief explanation of why the change helps neighborhood operators track their numbers more efficiently.
 
-### 3. Share Your Backyard Stories
-We do not use GitHub for discussions or complex project requests. If you have practical organizing tips, local success stories, or lessons learned from running a block grid on your street, we share those directly with the wider community on our Substack newsletter.
-
----
-
-## Ground Rules for Changes
-
-* **Keep It Community-Casual:** Avoid academic jargon, corporate buzzwords, and clunky data practices. Write like you are talking to a neighbor over the backyard fence.
-* **Enforce Privacy by Design:** Please don't submit changes that require cloud tracking, third party software accounts, or collecting private household data such as full names, exact addresses, or phone numbers.
-* **Stay Grounded:** We make low-tech, transparent tools. Keep files compatible with basic, offline software so that any independent organizer can fork or reproduce them easily.
+### Adding Research and Playbooks
+When writing guidelines for the community research space, stick to the system mapping approach. Break down top-down institutional rules into readable, defensive marketplace realities that any creator can understand at a glance.
